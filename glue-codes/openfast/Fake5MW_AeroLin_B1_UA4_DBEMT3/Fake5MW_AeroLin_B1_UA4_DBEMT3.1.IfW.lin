@@ -1,5 +1,5 @@
 
-Linearized model: Predictions were generated on 10-Dec-2026 at 12:21:00 using OpenFAST, compiled on Dec 10 2026 at 10:19:01 as a 64-bit application using double precision at commit v5.0.0-5-gf22c72db-dirty
+Linearized model: Predictions were generated on 10-Dec-2026 at 12:45:15 using OpenFAST, compiled on Dec 10 2026 at 12:41:17 as a 64-bit application using double precision at commit v5.0.0-6-g5aef9003-dirty
  linked with  NWTC Subroutine Library; ElastoDyn; InflowWind; AeroDyn
 
 Description from the FAST input file: One blade, 4 aero-stations, Linearization with continuous-state aerodynamic modules | Sign convention: s=+1 right-hand about shaft e_shaft; Omega_vec=s|Omega|e_shaft. Rotor speed, torque, power and azimuth follow s; thrust acts along the shaft. Channels grouped by rotor prefix R# and blade B# (R#.B#); azimuth theta_K=theta_1+s(K-1)2pi/N.
